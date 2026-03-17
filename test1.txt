@@ -13,3 +13,5 @@ Haii,how are you?
 
 payment methods added
 
+upi,credit.
+
